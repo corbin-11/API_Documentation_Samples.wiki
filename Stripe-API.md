@@ -30,6 +30,6 @@ You can scroll and locate individual customer accounts via their "id".
 ### Example
 If you have correctly performed the GET operation, you results should like this: 
 
-
+![Body](https://github.com/corbin-11/API_Documentation_Samples/blob/main/Body.png)
 
 
