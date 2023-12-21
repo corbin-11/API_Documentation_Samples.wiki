@@ -14,13 +14,23 @@ If you are using Postman, you will need to have created a workspace and selected
 
 1. Enter the following endpoint: {{baseUrl}}/v1/customers
 
+![Endpoint](https://github.com/corbin-11/API_Documentation_Samples/blob/main/Endpoint.png)
+
 2. Click on SEND (no parameters are needed for this GET operation)
+
+![Send](https://github.com/corbin-11/API_Documentation_Samples/blob/main/Send.png)
 
 3. View the results in the Body of the response
 
+![Response](https://github.com/corbin-11/API_Documentation_Samples/blob/main/Response.png)
+
 4. Make sure the Status of the response indicates OK
 
+![Status](https://github.com/corbin-11/API_Documentation_Samples/blob/main/Status.png)
+
 5. Scroll to locate each user "id"
+
+![id](https://github.com/corbin-11/API_Documentation_Samples/blob/main/id.png)
 
 ### Result
 You will see in the Body of the response a schema of code listing all customers (users).
