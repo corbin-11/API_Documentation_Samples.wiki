@@ -33,12 +33,12 @@ If you are using Postman, you will need to have created a workspace and selected
 ![id](https://github.com/corbin-11/API_Documentation_Samples/blob/main/id.png)
 
 ### Result
-You will see in the Body of the response a schema of code listing all customers (users).
-You can choose whichever coding format (JSON, XML) you wish for viewing.
+You will see in the Body of the response a schema of code listing all customers. 
+You can choose whichever coding format (e.g. JSON, XML) you wish for viewing. 
 You can scroll and locate individual customer accounts via their "id". 
 
 ### Example
-If you have correctly performed the GET operation, you results should like this: 
+If you have correctly performed the GET operation, your results should like this: 
 
 ![Body](https://github.com/corbin-11/API_Documentation_Samples/blob/main/Body.png)
 
