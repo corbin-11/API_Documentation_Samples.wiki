@@ -1,26 +1,35 @@
 # Getting started
 
-## How to create an account for Stripe API
+## How to List All Customers
 
 ### Summary
+This guide will help you to execute the operation to list all customers in the Stripe API. 
 
 ### Prerequisites
+You will need to have connected to Stripe's API via the following URL: https://stripe.com/docs/api
+In addition, you will need to have a platform for working on the API. We recommend Postman for this task.
+If you are using Postman, you will need to have created a workspace and selected the environment for Stripe API.
 
 ### Steps
 
-1. 
+1. Enter the following endpoint: {{baseUrl}}/v1/customers
 
-2. 
+2. Click on SEND (no parameters are needed for this GET operation)
 
-3. 
+3. View the results in the Body of the response
 
-4. 
+4. Make sure the Status of the response indicates OK
 
-5. 
+5. Scroll to locate each user "id"
 
 ### Result
-
+You will see in the Body of the response a schema of code listing all customers (users).
+You can choose whichever coding format (JSON, XML) you wish for viewing.
+You can scroll and locate individual customer accounts via their "id". 
 
 ### Example
+If you have correctly performed the GET operation, you results should like this: 
+
+
 
 
